@@ -1,4 +1,4 @@
-# LLM Groq Workshop
+# LLM Groq
 
 A minimal Python command-line app that sends a question to Groq's
 `openai/gpt-oss-20b` chat model and prints the response.
